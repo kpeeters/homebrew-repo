@@ -6,10 +6,10 @@ class Cadabra2Devel < Formula
   
   desc "A field-theory motivated approach to computer algebra (current development branch)."
   homepage "https://cadabra.science/"
-  url "https://github.com/kpeeters/cadabra2/archive/9eb25614a205a0eb4d0bf223ff79fbd099355fcf.tar.gz"
-  sha256 "e1286eaaecd613e567fa7d14389e3755e742c5b8d35ab1b2a4121ee205fab350"
+  url "https://github.com/kpeeters/cadabra2/archive/c1729d91a5500798479d7105f104d415fe5c5515.tar.gz"
+  sha256 "ef5697b765a542664fd0b72892d202caa4747c63ebe7a52c4be8487403ad0fa3"
   conflicts_with "cadabra2", because: "You can only install the normal or the devel version, not both."
-  version "2.6.2.9eb25614a205a0eb4d0bf223ff79fbd099355fcf"
+  version "2.6.2.c1729d91a5500798479d7105f104d415fe5c5515"
   
   depends_on "cmake" => :build
   depends_on "pkgconfig" => :build
